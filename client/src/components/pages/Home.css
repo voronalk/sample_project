@@ -1,0 +1,22 @@
+.hero-section {
+  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 50%, #f5f3ff 100%);
+}
+
+.dark .hero-section {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+}
+
+.feature-card {
+  text-align: center;
+  height: 100%;
+}
+
+.stats-section {
+  background-color: var(--bs-primary);
+  color: white;
+}
+
+.emoji-large {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
